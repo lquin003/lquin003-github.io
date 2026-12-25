@@ -1,81 +1,64 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Luis Quintanilla | Portfolio</title>
-    <script src="https://cdn.tailwindcss.com"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luis Quintanilla | Computational Biologist</title>
+  <meta name="description" content="Luis Quintanilla is a computational biologist at Genentech working on multiomic human biomarker data from clinical trials, with a focus on inflammatory bowel disease.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="stylesheet" href="style.css">
 </head>
-<body class="bg-gray-50 text-gray-800 font-sans leading-normal tracking-normal">
+<body>
+  <nav class="nav" aria-label="Main">
+    <div class="wrap">
+      <a href="#research">Research</a>
+      <a href="#cv">CV</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-    <nav class="bg-white shadow-md sticky top-0 z-10">
-        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold text-blue-600">Luis Quintanilla</a>
-            <div class="space-x-6">
-                <a href="#about" class="hover:text-blue-500">About</a>
-                <a href="#cv" class="hover:text-blue-500">CV</a>
-                <a href="#publications" class="hover:text-blue-500">Publications</a>
-                <a href="#contact" class="hover:text-blue-500">Contact</a>
-            </div>
-        </div>
-    </nav>
-
-    <header class="container mx-auto px-6 py-16 text-center">
-        <h1 class="text-5xl font-extrabold mb-4">Hi, I'm Luis.</h1>
-        <p class="text-xl text-gray-600 mb-8">Researcher | Developer | Problem Solver</p>
-        <a href="#contact" class="bg-blue-600 text-white px-8 py-3 rounded-full font-bold hover:bg-blue-700 transition">Get in Touch</a>
+  <main class="wrap">
+    <header class="intro">
+      <h1>Luis Quintanilla</h1>
+      <p class="role">Computational biologist, Genentech</p>
+      <p>I am a computational scientist with both wet-lab and computational experience. I analyze multiomic human biomarker data from clinical trials to enable reverse translation, drive target discovery, and improve our understanding of diseases such as inflammatory bowel disease.</p>
     </header>
 
-    <section id="about" class="container mx-auto px-6 py-12">
-        <h2 class="text-3xl font-bold border-b-2 border-blue-600 inline-block mb-6">About Me</h2>
-        <p class="text-lg text-gray-700 max-w-3xl">
-            Insert a brief bio here. Talk about your expertise, what drives you, and maybe a 
-            mention of your favorite coffee blend or a quirky hobby to prove you aren't an AI in disguise.
-        </p>
+    <section id="research">
+      <h2>Research interests</h2>
+      <ul class="topics">
+        <li>Multiomic analysis of human clinical data</li>
+        <li>Genomics in inflammatory bowel disease</li>
+        <li>Applied AI and machine learning for biological insight</li>
+      </ul>
     </section>
 
-    <section id="cv" class="bg-blue-50 py-12">
-        <div class="container mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold mb-6">Curriculum Vitae</h2>
-            <p class="mb-8 text-gray-600">Want the full professional breakdown? Download my CV below.</p>
-            <a href="cv.pdf" target="_blank" class="inline-flex items-center bg-white border-2 border-blue-600 text-blue-600 px-6 py-3 rounded-lg font-bold hover:bg-blue-600 hover:text-white transition">
-                <svg class="w-5 h-5 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-                Download CV (PDF)
-            </a>
-        </div>
+    <section id="cv">
+      <h2>Experience and education</h2>
+      <div class="cv">
+        <ul>
+          <li><h3>Senior Scientist, DDTP</h3><p>Genentech, Computational Sciences Center of Excellence, Immunology and CVRM</p><p>2022–present</p></li>
+          <li><h3>Doctoral Graduate Researcher</h3><p>University of North Carolina at Chapel Hill</p><p>2016–2022</p></li>
+          <li><h3>Graduate Researcher</h3><p>San Francisco State University</p><p>2014–2016</p></li>
+        </ul>
+        <ul>
+          <li><h3>Ph.D. in Neuroscience</h3><p>University of North Carolina at Chapel Hill, 2022</p></li>
+          <li><h3>M.S. in Cell and Molecular Biology</h3><p>San Francisco State University, 2016</p></li>
+          <li><h3>B.S. in Neuroscience</h3><p>University of California, Riverside, 2012</p></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="publications" class="container mx-auto px-6 py-12">
-        <h2 class="text-3xl font-bold border-b-2 border-blue-600 inline-block mb-8">Selected Publications</h2>
-        
-        <div class="space-y-8">
-            <div class="p-6 bg-white rounded-lg shadow-sm border-l-4 border-blue-600">
-                <h3 class="text-xl font-bold">The Impact of Neural Networks on Modern Data Analysis</h3>
-                <p class="text-gray-500 text-sm mb-2">Journal of Tech Excellence, 2024</p>
-                <p class="text-gray-700 italic mb-3">L. Quintanilla, et al.</p>
-                <a href="#" class="text-blue-600 hover:underline">Read Paper →</a>
-            </div>
-
-            <div class="p-6 bg-white rounded-lg shadow-sm border-l-4 border-blue-600">
-                <h3 class="text-xl font-bold">Automating the Future: A Practical Guide</h3>
-                <p class="text-gray-500 text-sm mb-2">Conference on Intelligent Systems, 2023</p>
-                <p class="text-gray-700 italic mb-3">L. Quintanilla</p>
-                <a href="#" class="text-blue-600 hover:underline">Read Paper →</a>
-            </div>
-        </div>
+    <section id="contact">
+      <h2>Contact</h2>
+      <ul class="contact">
+        <li>Email: <a href="mailto:01luisquintanilla@gmail.com">01luisquintanilla@gmail.com</a></li>
+        <li>GitHub: <a href="https://github.com/lquin003">lquin003</a></li>
+        <li>LinkedIn: <a href="https://www.linkedin.com/in/01-luis-quintanilla">01-luis-quintanilla</a></li>
+      </ul>
     </section>
+  </main>
 
-    <footer id="contact" class="bg-gray-900 text-white py-12 mt-12">
-        <div class="container mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold mb-4">Let's Connect</h2>
-            <div class="flex justify-center space-x-6 mb-8">
-                <a href="https://github.com/luisquintanilla" class="hover:text-blue-400">GitHub</a>
-                <a href="https://linkedin.com/in/luisquintanilla" class="hover:text-blue-400">LinkedIn</a>
-                <a href="mailto:email@example.com" class="hover:text-blue-400">Email</a>
-            </div>
-            <p class="text-gray-500 text-sm">&copy; 2026 Luis Quintanilla. Built with ☕ and Code.</p>
-        </div>
-    </footer>
-
+  <footer><div class="wrap">© 2026 Luis Quintanilla</div></footer>
 </body>
 </html>
